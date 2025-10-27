@@ -9,8 +9,7 @@ Communication: RESTful API calls between frontend and backend
 1. Start the Backend
 cd backend
 python app.py
-The Flask server will start on http://localhost:5000
-
+The Flask server will start on [https://traffic-flow-ai-copy-6a644f42.base44.app/]
 2. Open the Frontend
 Open integrated-frontend.html in your browser
 Or use Live Server extension in VS Code
@@ -58,7 +57,7 @@ Can be disabled at any time
 Backend URL
 Change the backend URL in integrated-frontend.html:
 
-const BACKEND_URL = 'http://localhost:5000';
+const[https://traffic-flow-ai-copy-6a644f42.base44.app/]
 CORS Settings
 The backend includes CORS support for frontend integration:
 
